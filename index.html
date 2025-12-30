@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard WAR</title>
+<style>
+body { font-family: Arial; }
+.page { display: none; }
+.page.active { display: block; }
+table { border-collapse: collapse; }
+td, th { border: 1px solid #ccc; padding: 6px; }
+</style>
+</head>
+
+<body>
+
+<nav>
+  <button onclick="go('home')">Home</button>
+  <button onclick="go('cadastro')">Cadastro</button>
+  <button onclick="go('dashboard')">Dashboard</button>
+</nav>
+
+<div id="home" class="page active">
+  <h2>Bem-vindo</h2>
+</div>
+
+<div id="cadastro" class="page">
+  <h2>Nova Partida</h2>
+  <input id="jogador" placeholder="Jogador">
+  <label><input type="checkbox" id="vitoria"> Vitória</label>
+  <button onclick="salvar()">Salvar</button>
+</div>
+
+<div id="dashboard" class="page">
+  <h2>Ranking Global</h2>
+  <table id="global"></table>
+
+  <h2>Ranking Mensal</h2>
+  <table id="mensal"></table>
+
+  <h2>Ranking Performance</h2>
+  <table id="performance"></table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
